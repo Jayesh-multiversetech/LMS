@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "e4d8f1f5-4d6d-7f5f-1f5f-4d5e6f708192",
+  "alias": "TrainerDashboardWebPart",
+  "componentType": "WebPart",
+  "version": "1.0.0",
+  "manifestVersion": 2,
+  "preconfiguredEntries": [
+    {
+      "groupId": "00000000-0000-0000-0000-000000000000",
+      "title": { "default": "Trainer Dashboard" },
+      "description": { "default": "Manage sessions and assessments" },
+      "officeFabricIconFontName": "Dashboard",
+      "properties": {
+        "title": "Trainer Dashboard"
+      }
+    }
+  ]
+}

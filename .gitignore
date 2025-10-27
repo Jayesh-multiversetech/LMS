@@ -1,0 +1,31 @@
+# SPFx specific
+*.log
+node_modules
+lib
+dist
+temp
+release
+.heft
+.yo-rc.json
+
+# VS Code specific
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build results
+*.sppkg
+solution/*.sppkg
+
+# Misc
+.DS_Store
+Thumbs.db

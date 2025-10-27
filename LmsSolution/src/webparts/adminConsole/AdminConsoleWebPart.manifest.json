@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "b1a5f8c2-1d3a-4c2d-9c2f-1a2b3c4d5e6f",
+  "alias": "AdminConsoleWebPart",
+  "componentType": "WebPart",
+  "version": "1.0.0",
+  "manifestVersion": 2,
+  "preconfiguredEntries": [
+    {
+      "groupId": "00000000-0000-0000-0000-000000000000",
+      "title": { "default": "Admin Console" },
+      "description": { "default": "Course and user management console" },
+      "officeFabricIconFontName": "Page",
+      "properties": {
+        "title": "Admin Console"
+      }
+    }
+  ]
+}

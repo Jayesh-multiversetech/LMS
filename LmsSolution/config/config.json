@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "c2b6f9d3-2e4b-5d3e-9d3f-2b3c4d5e6f70": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/courseCatalog/CourseCatalogWebPart.js",
+          "manifest": "./src/webparts/courseCatalog/CourseCatalogWebPart.manifest.json"
+        }
+      ]
+    },
+    "d3c7f0e4-3f5c-6e4f-0e4f-3c4d5e6f7081": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/courseDetail/CourseDetailWebPart.js",
+          "manifest": "./src/webparts/courseDetail/CourseDetailWebPart.manifest.json"
+        }
+      ]
+    },
+    "b1a5f8c2-1d3a-4c2d-9c2f-1a2b3c4d5e6f": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/adminConsole/AdminConsoleWebPart.js",
+          "manifest": "./src/webparts/adminConsole/AdminConsoleWebPart.manifest.json"
+        }
+      ]
+    },
+    "e4d8f1f5-4d6d-7f5f-1f5f-4d5e6f708192": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/trainerDashboard/TrainerDashboardWebPart.js",
+          "manifest": "./src/webparts/trainerDashboard/TrainerDashboardWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js",
+    "CourseCatalogWebPartStrings": "src/webparts/courseCatalog/loc/{locale}.js",
+    "CourseDetailWebPartStrings": "src/webparts/courseDetail/loc/{locale}.js",
+    "AdminConsoleWebPartStrings": "src/webparts/adminConsole/loc/{locale}.js",
+    "TrainerDashboardWebPartStrings": "src/webparts/trainerDashboard/loc/{locale}.js"
+  }
+}

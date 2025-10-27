@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "d3c7f0e4-3f5c-6e4f-0e4f-3c4d5e6f7081",
+  "alias": "CourseDetailWebPart",
+  "componentType": "WebPart",
+  "version": "1.0.0",
+  "manifestVersion": 2,
+  "preconfiguredEntries": [
+    {
+      "groupId": "00000000-0000-0000-0000-000000000000",
+      "title": { "default": "Course Detail" },
+      "description": { "default": "View course details and materials" },
+      "officeFabricIconFontName": "PageList",
+      "properties": {
+        "title": "Course Detail"
+      }
+    }
+  ]
+}

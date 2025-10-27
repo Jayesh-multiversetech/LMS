@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "c2b6f9d3-2e4b-5d3e-9d3f-2b3c4d5e6f70",
+  "alias": "CourseCatalogWebPart",
+  "componentType": "WebPart",
+  "version": "1.0.0",
+  "manifestVersion": 2,
+  "preconfiguredEntries": [
+    {
+      "groupId": "00000000-0000-0000-0000-000000000000",
+      "title": { "default": "Course Catalog" },
+      "description": { "default": "Browse and enroll in courses" },
+      "officeFabricIconFontName": "Tiles",
+      "properties": {
+        "title": "Course Catalog"
+      }
+    }
+  ]
+}
